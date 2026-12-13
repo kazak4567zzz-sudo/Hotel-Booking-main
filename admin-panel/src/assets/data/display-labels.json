@@ -1,0 +1,16 @@
+{
+  "admin": "Әкімші", "user": "Қонақ", "male": "Ер", "female": "Әйел",
+  "single": "Бір кісілік", "couple": "Екі кісілік", "double": "Екі кісілік", "family": "Отбасылық", "presidential": "Президенттік",
+  "pending": "Күтілуде", "cancel": "Бас тартылған", "approved": "Расталған", "rejected": "Қабылданбаған", "in-reviews": "Пікір күтілуде", "completed": "Аяқталған",
+  "Single Deluxe Room": "Бір кісілік делюкс", "Couple Suite Room": "Екі кісілік люкс", "Family Luxury Room": "Отбасылық люкс", "Presidential Suite Room": "Президенттік люкс",
+  "Experience premium comfort in our Single Deluxe Room. Designed specifically for solo travelers looking for luxury and utility, this room features a spacious bed, an ergonomic workspace, and high-speed internet connectivity.": "Жеке саяхатшыларға арналған делюкс нөмірінде жоғары деңгейлі жайлылықты сезініңіз. Кең кереует, ыңғайлы жұмыс орны және жылдам интернет демалыс пен жұмысты үйлестіруге мүмкіндік береді.",
+  "Perfect for couples seeking a romantic getaway, the Couple Suite Room offers spectacular views, a plush king-sized bed, cozy seating area, and elegant modern decor to make your stay memorable.": "Екі кісілік люкс — жұптарға арналған ерекше демалыс орны. Әсем көрініс, үлкен әрі жұмсақ кереует, жайлы демалыс бұрышы және заманауи интерьер сапарыңызды ұмытылмас етеді.",
+  "Our Family Luxury Room provides ample space for the entire family. Features multiple beds, child-friendly amenities, and a separate living space for bonding and relaxation.": "Отбасылық люкс бүкіл отбасыға жеткілікті кеңістік ұсынады. Бірнеше кереует, балаларға ыңғайлы жағдайлар және бірге демалуға арналған бөлек қонақ бөлмесі бар.",
+  "Indulge in unparalleled opulence in our Presidential Suite. A magnificent bedroom, spacious private lounge, premium bath facilities, and dedicated butler service await you.": "Президенттік люксте ерекше сән-салтанатты сезініңіз. Сізді әсем жатын бөлме, кең жеке қонақ бөлмесі, жоғары сапалы жуыну жабдықтары және жеке қызмет көрсету күтеді.",
+  "Free Wifi": "Тегін Wi-Fi", "Air Conditioner": "Кондиционер", "Flat-Screen TV": "Жалпақ экранды теледидар", "Mini Bar": "Шағын бар", "Safe Box": "Сейф", "Room Service": "Нөмірге қызмет көрсету", "Balcony": "Балкон", "Mini Fridge": "Шағын тоңазытқыш", "Kid Friendly": "Балаларға қолайлы", "Kitchenette": "Шағын асүй", "Jacuzzi": "Джакузи", "Ocean View": "Теңіз көрінісі",
+  "Plush pillows and breathable bed linens": "Жұмсақ жастықтар мен ауа өткізетін төсек-орын",
+  "Soft, oversized bath towels": "Жұмсақ әрі үлкен сүлгілер",
+  "Full-sized, pH-balanced toiletries": "pH деңгейі теңгерілген жуыну құралдары",
+  "Complimentary refreshments": "Тегін сусындар", "Adequate safety/security": "Қауіпсіздік қызметі", "Internet": "Интернет", "Comfortable beds": "Жайлы кереуеттер",
+  "Excellent experience! The Single Deluxe room was clean, quiet, and extremely cozy. The room service was top-notch.": "Тамаша демалыс болды! Бір кісілік делюкс таза, тыныш әрі өте жайлы екен. Нөмірге қызмет көрсету де жоғары деңгейде."
+}
